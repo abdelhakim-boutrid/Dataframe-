@@ -1,1 +1,1 @@
-N'OUBLIEZ PAS DE LIRE LES COMMENTAIRES (c'est-à-dire les // et les /* */) EN EN-TÊTE DES FICHIERS DE CODE !!!
+Ce projet a été réalisé en collaboration avec [SheyMax] et [Davy2005]. Code source original par l'équipe [Codeadicts de l'efrei].
